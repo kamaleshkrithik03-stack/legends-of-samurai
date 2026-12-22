@@ -1,0 +1,24 @@
+[gd_scene format=3 uid="uid://82e3ktpllrtj"]
+
+[ext_resource type="FontFile" uid="uid://y7te3cf0wt6d" path="res://Aramis Italic.ttf" id="1_lti8b"]
+
+[sub_resource type="FontVariation" id="FontVariation_orua6"]
+base_font = ExtResource("1_lti8b")
+
+[node name="main" type="Node2D" unique_id=1583222389]
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=111210107]
+offset_top = -2.0
+offset_right = 1153.0
+offset_bottom = 647.0
+color = Color(1, 1, 0.7607843, 1)
+
+[node name="title" type="Label" parent="." unique_id=877174667]
+offset_left = 401.0
+offset_top = 121.0
+offset_right = 735.0
+offset_bottom = 170.0
+theme_override_colors/font_color = Color(0.072842635, 0.072842635, 0.072842635, 1)
+theme_override_fonts/font = SubResource("FontVariation_orua6")
+theme_override_font_sizes/font_size = 37
+text = "Ledgends of the samurai"

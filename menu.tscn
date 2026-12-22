@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://82e3ktpllrtj"]
 
 [ext_resource type="FontFile" uid="uid://y7te3cf0wt6d" path="res://Aramis Italic.ttf" id="1_lti8b"]
+[ext_resource type="Script" uid="uid://ch1mvor5nx82l" path="res://menu.gd" id="1_mae5d"]
 [ext_resource type="Texture2D" uid="uid://b12vd6t4b2iwo" path="res://pngtree-japanese-samurai-holding-katana-artwork-png-image_12010241 (1).png" id="1_ouk20"]
 
 [sub_resource type="FontVariation" id="FontVariation_orua6"]
@@ -24,7 +25,9 @@ corner_radius_bottom_right = 16
 corner_radius_bottom_left = 16
 corner_detail = 5
 
-[node name="main" type="Node2D" unique_id=1583222389]
+[node name="main" type="Node2D" unique_id=1583222389 node_paths=PackedStringArray("level1_death")]
+script = ExtResource("1_mae5d")
+level1_death = NodePath("level 1")
 
 [node name="boredre" type="ColorRect" parent="." unique_id=1711266204]
 offset_right = 1156.0

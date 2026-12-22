@@ -1,0 +1,58 @@
+[gd_scene format=3 uid="uid://jj23p6ed7oe7"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_jpyye"]
+radius = 0.35
+height = 1.8
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_orua6"]
+albedo_color = Color(0.45490196, 0.21960784, 0.02745098, 1)
+
+[sub_resource type="TorusMesh" id="TorusMesh_jpyye"]
+material = SubResource("StandardMaterial3D_orua6")
+inner_radius = 0.22
+outer_radius = 0.25
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_lgp48"]
+albedo_color = Color(0.24477637, 0.2447764, 0.24477637, 1)
+metallic = 0.5
+roughness = 0.15
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_jpyye"]
+material = SubResource("StandardMaterial3D_lgp48")
+top_radius = 0.25
+bottom_radius = 0.48
+height = 0.52
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_jwv3a"]
+albedo_color = Color(0.34407577, 0.34407574, 0.34407574, 1)
+metallic = 0.25
+roughness = 0.27
+
+[sub_resource type="BoxMesh" id="BoxMesh_lgp48"]
+material = SubResource("StandardMaterial3D_jwv3a")
+size = Vector3(0.45, 0.52, 0.03)
+
+[node name="main" type="Node3D" unique_id=1268724475]
+
+[node name="samurai" type="CharacterBody3D" parent="." unique_id=1021603994]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="samurai" unique_id=486739144]
+shape = SubResource("CapsuleShape3D_jpyye")
+
+[node name="pelvis" type="Node3D" parent="samurai" unique_id=1392822591]
+
+[node name="band" type="MeshInstance3D" parent="samurai/pelvis" unique_id=96294637]
+mesh = SubResource("TorusMesh_jpyye")
+
+[node name="kazuri" type="Node3D" parent="samurai/pelvis" unique_id=1491959454]
+
+[node name="skirt" type="MeshInstance3D" parent="samurai/pelvis/kazuri" unique_id=1891786165]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.2668904, 0)
+mesh = SubResource("CylinderMesh_jpyye")
+
+[node name="kazuri front" type="MeshInstance3D" parent="samurai/pelvis/kazuri" unique_id=1215029970]
+transform = Transform3D(1, 0, 0, 0, 0.8894164, 0.45709795, 0, -0.45709795, 0.8894164, 0, -0.24881145, 0.355)
+mesh = SubResource("BoxMesh_lgp48")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=1753550471]
+transform = Transform3D(-0.18573572, 0, 0.98259974, 0, 1, 0, -0.98259974, 0, -0.18573572, 1.0720129, 0.2164725, 0)

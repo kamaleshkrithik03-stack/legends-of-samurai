@@ -1,17 +1,46 @@
 [gd_scene format=3 uid="uid://82e3ktpllrtj"]
 
 [ext_resource type="FontFile" uid="uid://y7te3cf0wt6d" path="res://Aramis Italic.ttf" id="1_lti8b"]
+[ext_resource type="Texture2D" uid="uid://b12vd6t4b2iwo" path="res://pngtree-japanese-samurai-holding-katana-artwork-png-image_12010241 (1).png" id="1_ouk20"]
 
 [sub_resource type="FontVariation" id="FontVariation_orua6"]
 base_font = ExtResource("1_lti8b")
 
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_mae5d"]
+content_margin_left = 4.0
+content_margin_top = 4.0
+content_margin_right = 4.0
+content_margin_bottom = 4.0
+bg_color = Color(0.65507555, 0.17429194, 0, 1)
+border_width_left = 20
+border_width_top = 20
+border_width_right = 20
+border_width_bottom = 20
+border_color = Color(0.31989324, 0.113650225, 0.04595898, 1)
+border_blend = true
+corner_radius_top_left = 16
+corner_radius_top_right = 16
+corner_radius_bottom_right = 16
+corner_radius_bottom_left = 16
+corner_detail = 5
+
 [node name="main" type="Node2D" unique_id=1583222389]
 
+[node name="boredre" type="ColorRect" parent="." unique_id=1711266204]
+offset_right = 1156.0
+offset_bottom = 649.0
+
 [node name="ColorRect" type="ColorRect" parent="." unique_id=111210107]
-offset_top = -2.0
-offset_right = 1153.0
-offset_bottom = 647.0
-color = Color(1, 1, 0.7607843, 1)
+offset_left = 18.0
+offset_top = 12.0
+offset_right = 1139.0
+offset_bottom = 636.0
+color = Color(1, 0.5058824, 0.12156863, 1)
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1565667152]
+position = Vector2(570, 322.00003)
+scale = Vector2(1.1166667, 1.0916667)
+texture = ExtResource("1_ouk20")
 
 [node name="title" type="Label" parent="." unique_id=877174667]
 offset_left = 401.0
@@ -22,3 +51,12 @@ theme_override_colors/font_color = Color(0.072842635, 0.072842635, 0.072842635, 
 theme_override_fonts/font = SubResource("FontVariation_orua6")
 theme_override_font_sizes/font_size = 37
 text = "Ledgends of the samurai"
+
+[node name="level 1" type="Button" parent="." unique_id=733472557]
+offset_left = 212.0
+offset_top = 518.0
+offset_right = 402.0
+offset_bottom = 555.0
+theme_override_styles/normal = SubResource("StyleBoxFlat_mae5d")
+text = "level-1
+"

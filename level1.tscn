@@ -2,64 +2,18 @@
 
 [ext_resource type="Texture2D" uid="uid://sqtpyil21d5n" path="res://assets/red-sun-on-white-background-260nw-316393379.webp (1).png" id="1_jwv3a"]
 [ext_resource type="Texture2D" uid="uid://blv88cf0xaylk" path="res://assets/Untitled design (1).png" id="2_dopym"]
-[ext_resource type="Texture2D" path="res://assets/attack01/Samurai_Attack01_01.png" id="3_6wmxb"]
-[ext_resource type="Texture2D" path="res://assets/idle/Samurai_Idle0001.png" id="3_v38iq"]
-[ext_resource type="Texture2D" path="res://assets/block/Samurai_block_01.png" id="3_ycl4i"]
-[ext_resource type="Texture2D" path="res://assets/attack01/Samurai_Attack01_02.png" id="4_8652m"]
-[ext_resource type="Texture2D" path="res://assets/idle/Samurai_Idle0002.png" id="4_v8kj3"]
-[ext_resource type="Texture2D" path="res://assets/block/Samurai_block_02.png" id="4_yj3vc"]
-[ext_resource type="Texture2D" path="res://assets/idle/Samurai_Idle0003.png" id="5_eqrsh"]
-[ext_resource type="Texture2D" path="res://assets/attack01/Samurai_Attack01_03.png" id="5_jy3fw"]
-[ext_resource type="Texture2D" path="res://assets/block/Samurai_block_03.png" id="5_lp4dg"]
-[ext_resource type="Texture2D" path="res://assets/idle/Samurai_Idle0004.png" id="6_3l65w"]
-[ext_resource type="Texture2D" path="res://assets/block/Samurai_block_04.png" id="6_ctb2d"]
-[ext_resource type="Texture2D" path="res://assets/attack01/Samurai_Attack01_04.png" id="6_t8chk"]
-[ext_resource type="Texture2D" path="res://assets/idle/Samurai_Idle0005.png" id="7_rjtee"]
-[ext_resource type="Texture2D" path="res://assets/block/Samurai_block_05.png" id="7_rto3l"]
-[ext_resource type="Texture2D" path="res://assets/attack01/Samurai_Attack01_05.png" id="7_xhed0"]
-[ext_resource type="Texture2D" path="res://assets/idle/Samurai_Idle0006.png" id="8_1idop"]
-[ext_resource type="Texture2D" path="res://assets/attack01/Samurai_Attack01_06.png" id="8_6tyme"]
-[ext_resource type="Texture2D" path="res://assets/block/Samurai_block_06.png" id="8_q78qp"]
-[ext_resource type="Texture2D" path="res://assets/block/Samurai_block_07.png" id="9_6xxle"]
-[ext_resource type="Texture2D" path="res://assets/idle/Samurai_Idle0007.png" id="9_beq0j"]
-[ext_resource type="Texture2D" path="res://assets/attack01/Samurai_Attack01_07.png" id="9_ktasi"]
-[ext_resource type="Texture2D" path="res://assets/attack01/Samurai_Attack01_08.png" id="10_hxcog"]
-[ext_resource type="Texture2D" path="res://assets/idle/Samurai_Idle0008.png" id="10_nauge"]
-[ext_resource type="Texture2D" path="res://assets/block/Samurai_block_08.png" id="10_xps2w"]
-[ext_resource type="Texture2D" path="res://assets/attack02/Samurai_Attack02_01.png" id="11_bi6q3"]
-[ext_resource type="Texture2D" path="res://assets/idle/Samurai_Idle0009.png" id="11_ycv2e"]
-[ext_resource type="Texture2D" path="res://assets/idle/Samurai_Idle0010.png" id="12_c5gc3"]
-[ext_resource type="Texture2D" path="res://assets/attack02/Samurai_Attack02_02.png" id="12_lslib"]
-[ext_resource type="Texture2D" path="res://assets/idle/Samurai_Idle0011.png" id="13_6e4cv"]
-[ext_resource type="Texture2D" path="res://assets/attack02/Samurai_Attack02_03.png" id="13_d78wo"]
-[ext_resource type="Texture2D" path="res://assets/attack02/Samurai_Attack02_04.png" id="14_2cjx3"]
-[ext_resource type="Texture2D" path="res://assets/idle/Samurai_Idle0012.png" id="14_uuy0h"]
-[ext_resource type="Texture2D" path="res://assets/attack02/Samurai_Attack02_05.png" id="15_qx55u"]
-[ext_resource type="Texture2D" path="res://assets/attack02/Samurai_Attack02_06.png" id="16_o45kq"]
-[ext_resource type="Texture2D" path="res://assets/attack02/Samurai_Attack02_07.png" id="17_ycl4i"]
-[ext_resource type="Texture2D" path="res://assets/attack02/Samurai_Attack02_08_Out_01.png" id="18_yj3vc"]
-[ext_resource type="Texture2D" path="res://assets/attack02/Samurai_Attack02_08_Out_02.png" id="19_lp4dg"]
-[ext_resource type="Texture2D" path="res://assets/attack02/Samurai_Attack02_08_Out_03.png" id="20_ctb2d"]
-[ext_resource type="Texture2D" path="res://assets/attack03/Samura_Attack03_01.png" id="29_pqyna"]
-[ext_resource type="Texture2D" path="res://assets/attack03/Samura_Attack03_02.png" id="30_7g1pp"]
-[ext_resource type="Texture2D" path="res://assets/attack03/Samura_Attack03_03.png" id="31_ktpp7"]
-[ext_resource type="Texture2D" path="res://assets/attack03/Samura_Attack03_04.png" id="32_mcvfq"]
-[ext_resource type="Texture2D" path="res://assets/attack03/Samura_Attack03_05_Out_01.png" id="33_xnk0v"]
-[ext_resource type="Texture2D" path="res://assets/attack03/Samura_Attack03_05_Out_02.png" id="34_kt8t3"]
-[ext_resource type="Texture2D" path="res://assets/run/run/samurai_run_01.png" id="47_6dqlg"]
-[ext_resource type="Texture2D" path="res://assets/run/run/samurai_run_02.png" id="48_nbsev"]
-[ext_resource type="Texture2D" path="res://assets/run/run/samurai_run_03.png" id="49_pilen"]
-[ext_resource type="Texture2D" path="res://assets/run/run/samurai_run_04.png" id="50_8ywnu"]
-[ext_resource type="Texture2D" path="res://assets/run/run/samurai_run_05.png" id="51_35yik"]
-[ext_resource type="Texture2D" path="res://assets/run/run/samurai_run_06.png" id="52_mkgpj"]
-[ext_resource type="Texture2D" path="res://assets/run/run/samurai_run_07.png" id="53_eugbi"]
-[ext_resource type="Texture2D" path="res://assets/run/run/samurai_run_08.png" id="54_kgbam"]
-[ext_resource type="Texture2D" path="res://assets/run/run/samurai_run_09.png" id="55_1hot3"]
-[ext_resource type="Texture2D" path="res://assets/run/run/samurai_run_10.png" id="56_kb8qt"]
-[ext_resource type="Texture2D" path="res://assets/run/run/samurai_run_11.png" id="57_h4n4h"]
-[ext_resource type="Texture2D" path="res://assets/run/run/samurai_run_12.png" id="58_mjcmc"]
-[ext_resource type="Texture2D" path="res://assets/run/run/samurai_run_13.png" id="59_jra0u"]
-[ext_resource type="Texture2D" path="res://assets/run/run/samurai_run_14.png" id="60_k2846"]
+[ext_resource type="Texture2D" uid="uid://cnp6gmxu8tihb" path="res://assets/player/idle/Samurai_Idle0001.png" id="3_6wmxb"]
+[ext_resource type="Texture2D" uid="uid://cke1omv1n23ga" path="res://assets/player/idle/Samurai_Idle0002.png" id="4_8652m"]
+[ext_resource type="Texture2D" uid="uid://dht2dp75svtm" path="res://assets/player/idle/Samurai_Idle0003.png" id="5_jy3fw"]
+[ext_resource type="Texture2D" uid="uid://m5vc3kidxnwj" path="res://assets/player/idle/Samurai_Idle0004.png" id="6_t8chk"]
+[ext_resource type="Texture2D" uid="uid://qm41icecokma" path="res://assets/player/idle/Samurai_Idle0005.png" id="7_xhed0"]
+[ext_resource type="Texture2D" uid="uid://bbyxwy8455gys" path="res://assets/player/idle/Samurai_Idle0006.png" id="8_6tyme"]
+[ext_resource type="Texture2D" uid="uid://bpfsoaxukmh4t" path="res://assets/player/idle/Samurai_Idle0007.png" id="9_ktasi"]
+[ext_resource type="Texture2D" uid="uid://itit1d3hjwlg" path="res://assets/player/idle/Samurai_Idle0008.png" id="10_hxcog"]
+[ext_resource type="Texture2D" uid="uid://cdgh4o7tcvcbr" path="res://assets/player/idle/Samurai_Idle0009.png" id="11_bi6q3"]
+[ext_resource type="Texture2D" uid="uid://dthmdp05m7y3q" path="res://assets/player/idle/Samurai_Idle0010.png" id="12_lslib"]
+[ext_resource type="Texture2D" uid="uid://bxco7rhriichl" path="res://assets/player/idle/Samurai_Idle0011.png" id="13_d78wo"]
+[ext_resource type="Texture2D" uid="uid://dm8e66qkl3av4" path="res://assets/player/idle/Samurai_Idle0012.png" id="14_2cjx3"]
 [ext_resource type="Texture2D" uid="uid://dkfelhb6pfbwm" path="res://assets/enemy/Individual Sprite/Idle/Bringer-of-Death_Idle_1.png" id="61_1hot3"]
 [ext_resource type="Texture2D" uid="uid://c1tay02dysqrw" path="res://assets/enemy/Individual Sprite/Attack/Bringer-of-Death_Attack_1.png" id="61_u6pfx"]
 [ext_resource type="Texture2D" uid="uid://tr35bamulwgc" path="res://assets/enemy/Individual Sprite/Idle/Bringer-of-Death_Idle_2.png" id="62_kb8qt"]
@@ -93,35 +47,6 @@ size = Vector2(1148, 140)
 animations = [{
 "frames": [{
 "duration": 1.0,
-"texture": ExtResource("3_ycl4i")
-}, {
-"duration": 1.0,
-"texture": ExtResource("4_yj3vc")
-}, {
-"duration": 1.0,
-"texture": ExtResource("5_lp4dg")
-}, {
-"duration": 1.0,
-"texture": ExtResource("6_ctb2d")
-}, {
-"duration": 1.0,
-"texture": ExtResource("7_rto3l")
-}, {
-"duration": 1.0,
-"texture": ExtResource("8_q78qp")
-}, {
-"duration": 1.0,
-"texture": ExtResource("9_6xxle")
-}, {
-"duration": 1.0,
-"texture": ExtResource("10_xps2w")
-}],
-"loop": 1,
-"name": &"block",
-"speed": 5.0
-}, {
-"frames": [{
-"duration": 1.0,
 "texture": ExtResource("3_6wmxb")
 }, {
 "duration": 1.0,
@@ -144,12 +69,7 @@ animations = [{
 }, {
 "duration": 1.0,
 "texture": ExtResource("10_hxcog")
-}],
-"loop": 1,
-"name": &"hit",
-"speed": 5.0
 }, {
-"frames": [{
 "duration": 1.0,
 "texture": ExtResource("11_bi6q3")
 }, {
@@ -161,138 +81,9 @@ animations = [{
 }, {
 "duration": 1.0,
 "texture": ExtResource("14_2cjx3")
-}, {
-"duration": 1.0,
-"texture": ExtResource("15_qx55u")
-}, {
-"duration": 1.0,
-"texture": ExtResource("16_o45kq")
-}, {
-"duration": 1.0,
-"texture": ExtResource("17_ycl4i")
-}, {
-"duration": 1.0,
-"texture": ExtResource("18_yj3vc")
-}, {
-"duration": 1.0,
-"texture": ExtResource("19_lp4dg")
-}, {
-"duration": 1.0,
-"texture": ExtResource("20_ctb2d")
-}],
-"loop": 1,
-"name": &"hit2",
-"speed": 5.0
-}, {
-"frames": [{
-"duration": 1.0,
-"texture": ExtResource("29_pqyna")
-}, {
-"duration": 1.0,
-"texture": ExtResource("30_7g1pp")
-}, {
-"duration": 1.0,
-"texture": ExtResource("31_ktpp7")
-}, {
-"duration": 1.0,
-"texture": ExtResource("32_mcvfq")
-}, {
-"duration": 1.0,
-"texture": ExtResource("33_xnk0v")
-}, {
-"duration": 1.0,
-"texture": ExtResource("34_kt8t3")
-}],
-"loop": 1,
-"name": &"hit3",
-"speed": 5.0
-}, {
-"frames": [{
-"duration": 1.0,
-"texture": ExtResource("3_v38iq")
-}, {
-"duration": 1.0,
-"texture": ExtResource("4_v8kj3")
-}, {
-"duration": 1.0,
-"texture": ExtResource("5_eqrsh")
-}, {
-"duration": 1.0,
-"texture": ExtResource("6_3l65w")
-}, {
-"duration": 1.0,
-"texture": ExtResource("7_rjtee")
-}, {
-"duration": 1.0,
-"texture": ExtResource("8_1idop")
-}, {
-"duration": 1.0,
-"texture": ExtResource("9_beq0j")
-}, {
-"duration": 1.0,
-"texture": ExtResource("10_nauge")
-}, {
-"duration": 1.0,
-"texture": ExtResource("11_ycv2e")
-}, {
-"duration": 1.0,
-"texture": ExtResource("12_c5gc3")
-}, {
-"duration": 1.0,
-"texture": ExtResource("13_6e4cv")
-}, {
-"duration": 1.0,
-"texture": ExtResource("14_uuy0h")
 }],
 "loop": 1,
 "name": &"idle",
-"speed": 5.0
-}, {
-"frames": [{
-"duration": 1.0,
-"texture": ExtResource("47_6dqlg")
-}, {
-"duration": 1.0,
-"texture": ExtResource("48_nbsev")
-}, {
-"duration": 1.0,
-"texture": ExtResource("49_pilen")
-}, {
-"duration": 1.0,
-"texture": ExtResource("50_8ywnu")
-}, {
-"duration": 1.0,
-"texture": ExtResource("51_35yik")
-}, {
-"duration": 1.0,
-"texture": ExtResource("52_mkgpj")
-}, {
-"duration": 1.0,
-"texture": ExtResource("53_eugbi")
-}, {
-"duration": 1.0,
-"texture": ExtResource("54_kgbam")
-}, {
-"duration": 1.0,
-"texture": ExtResource("55_1hot3")
-}, {
-"duration": 1.0,
-"texture": ExtResource("56_kb8qt")
-}, {
-"duration": 1.0,
-"texture": ExtResource("57_h4n4h")
-}, {
-"duration": 1.0,
-"texture": ExtResource("58_mjcmc")
-}, {
-"duration": 1.0,
-"texture": ExtResource("59_jra0u")
-}, {
-"duration": 1.0,
-"texture": ExtResource("60_k2846")
-}],
-"loop": 1,
-"name": &"run",
 "speed": 5.0
 }]
 
@@ -405,12 +196,25 @@ color = Color(0.003921569, 0.1254902, 0.20784314, 1)
 position = Vector2(132, 438)
 scale = Vector2(0.48802087, 0.38657406)
 sprite_frames = SubResource("SpriteFrames_jpyye")
-animation = &"run"
-frame_progress = 0.5813662
+animation = &"idle"
+frame_progress = 0.57355106
+
+[node name="ProgressBar" type="ProgressBar" parent="main samurai" unique_id=2054125851]
+offset_left = -127.04374
+offset_top = -1073.533
+offset_right = 370.88583
+offset_bottom = -998.515
+fill_mode = 1
 
 [node name="enemy" type="AnimatedSprite2D" parent="." unique_id=740739370]
-position = Vector2(936.99994, 465.125)
-scale = Vector2(2.0142853, 1.9811828)
+position = Vector2(899.5, 459.4375)
+scale = Vector2(2.235714, 2.2056453)
 sprite_frames = SubResource("SpriteFrames_orua6")
-animation = &"attack"
-frame_progress = 0.7402801
+animation = &"idle"
+frame_progress = 0.24600406
+
+[node name="ProgressBar" type="ProgressBar" parent="enemy" unique_id=2084251813]
+offset_left = -64.63257
+offset_top = -192.43234
+offset_right = 79.84027
+offset_bottom = -165.43234
